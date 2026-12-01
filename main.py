@@ -8,8 +8,8 @@ fully deterministic: the line below is the whole entry.
 import os
 
 PITCH = (
-    "Paper Kingdom: fold one sheet into a castle, a boat, then a plane, "
-    "and outrun the rain with all three."
+    "Borrowed Hands: swap hands with the jailer for one minute and "
+    "turn his own key from the other side."
 )
 
 
