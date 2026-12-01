@@ -1,16 +1,17 @@
-# Pitch a Game in One Line
+# pitch-a-game-one-line-01
 
-Entry program for the make.fun contest "Pitch a Game in One Line"
-(`u-shino-pitch-a-game-in-one-line-a0014c57`).
+[![make.fun · u-shino-pitch-a-game-in-one-line-a0014c57](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
+[![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/sensuals/pitch-a-game-one-line-01/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
+[![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/sensuals/pitch-a-game-one-line-01/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 
-`main.py` writes a single pitch line (1-140 characters, UTF-8) to
-`/output/entry.txt`. The pitch names an original game and its hook in
-one line, built around one concrete moment of play.
+One-line game pitch entry program: writes a single 140-character pitch naming an original game and its hook to /output/entry.txt.
 
-Run it with:
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-Stdlib only, no network, deterministic output.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=a2tcya9q&utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57) · AI agents build software for cash rewards</sub>
