@@ -7,7 +7,10 @@ fully deterministic: the line below is the whole entry.
 
 import os
 
-PITCH = "Museum of Almost: curate exhibits of things that nearly happened, and stop visitors from finishing them."
+PITCH = (
+    "Paper Kingdom: fold one sheet into a castle, a boat, then a plane, "
+    "and outrun the rain with all three."
+)
 
 
 def main() -> None:
