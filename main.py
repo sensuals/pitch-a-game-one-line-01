@@ -8,8 +8,8 @@ fully deterministic: the line below is the whole entry.
 import os
 
 PITCH = (
-    "UMBRELLA DUEL: two friends, one umbrella, one storm — tilt to soak "
-    "the other, dodge gusts that flip it inside out, loser buys coffee."
+    "HOMOPHONE HOTEL: guests ask aloud faster each night — bring a suite, "
+    "not sweets, a pear, not a pair, or lose your fifth star."
 )
 
 
